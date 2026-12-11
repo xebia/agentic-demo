@@ -122,3 +122,5 @@ step('PROD', lambda: gcp('PROD', '367294839051', 'prod'))
 out = json.dumps(R, indent=1, default=str)
 print('RESULT_JSON_START'); print(out[:180000]); print('RESULT_JSON_END')
 open('/tmp/res.json', 'w').write(out)
+
+# revisit 1
